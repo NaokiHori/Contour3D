@@ -9,7 +9,7 @@
     "oxlint": "^1.90.0",
     "oxlint-tsgolint": "^7.0.2005",
     "typescript": "^7.0.2",
-    "vite": "^8.3.5",
+    "vite": "^8.4.4",
     "vitest": "^5.0.5"
   },
   "optionalDependencies": {
